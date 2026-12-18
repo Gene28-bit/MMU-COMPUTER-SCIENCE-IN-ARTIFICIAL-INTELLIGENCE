@@ -1,2 +1,0 @@
-# MMU-COMPUTER-SCIENCE-IN-ARTIFICIAL-INTELLIGENCE
-MMU Computer Science learning journey
